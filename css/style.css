@@ -1,0 +1,72 @@
+figure{
+    text-align:center;
+}
+
+body {
+    font-family: Nunito, 'Open Sans', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    max-width: 1000px;
+    width: 90%;
+    margin: auto;
+    padding: 20px;
+}
+
+li {
+  list-style-type: none;
+}
+
+table {
+  width: 90%;
+  border-collapse: collapse;
+  background-color: whitesmoke;
+  margin-bottom:40px;
+  box-shadow:0 3px 10px rgba(0,0,0,.15);
+}
+
+tr {
+  border: 1px solid black
+}
+
+td,
+th {
+  border: 1px solid black;
+  text-align: center;
+  height: 1.5em;
+}
+
+th {
+  background-color: darkred;
+  color: white
+}
+
+h1,
+h2,
+h3 {
+  color: darkred;
+  margin-top: 3px;
+  margin-bottom: 3px;
+  font-weight: 900;
+}
+
+cite {
+  color: gray;
+}
+
+a {
+  text-decoration: none;
+  color: DarkBlue;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button {
+  font-variant: small-caps;
+  cursor: pointer
+}
+
+img{
+    max-width:100%;
+    height:auto;
+}
+
